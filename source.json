@@ -1,0 +1,23 @@
+{
+  "name": "US · Trade release calendar",
+  "hosts": [
+    "www.census.gov"
+  ],
+  "credentials": [],
+  "steps": [
+    {
+      "name": "us_trade_release_calendar",
+      "args": [],
+      "env": {},
+      "credentials": [],
+      "outputs": {
+        "datasets": [
+          "US_TRADE_RELEASE_CALENDAR.csv",
+          "US_TRADE_RELEASE_CALENDAR_STATUS.csv"
+        ],
+        "assets": []
+      },
+      "required": []
+    }
+  ]
+}
